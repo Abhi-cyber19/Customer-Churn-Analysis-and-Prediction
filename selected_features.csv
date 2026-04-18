@@ -1,0 +1,23 @@
+feature
+Contract_One year
+Contract_Two year
+TechSupport_No internet service
+OnlineSecurity_Yes
+MultipleLines_Yes
+OnlineSecurity_No internet service
+PaperlessBilling
+TechSupport_Yes
+gender
+Partner
+PaymentMethod_Electronic check
+InternetService_No
+DeviceProtection_No internet service
+tenure
+OnlineBackup_Yes
+OnlineBackup_No internet service
+TotalCharges
+StreamingTV_No internet service
+SeniorCitizen
+InternetService_Fiber optic
+StreamingMovies_No internet service
+MonthlyCharges
